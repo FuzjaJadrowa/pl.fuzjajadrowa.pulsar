@@ -65,7 +65,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/FuzjaJadrowa/Pulsar-Bridge.git
-        tag: b32
+        tag: b33
   - name: pulsar
     buildsystem: simple
     build-options:
